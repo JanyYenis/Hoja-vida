@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CV y portafolio de Jany Esteban Escobar Cabezas — Desarrollador Full Stack: Laravel, Flutter, Docker, APIs." />
+  <title>Jany Esteban Escobar — Full Stack Developer</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+
+  <!-- ============ NAVBAR ============ -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero">
+        <span class="brand-bracket">&lt;</span>JEE<span class="brand-bracket">/&gt;</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Formación</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li> -->
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header id="hero" class="hero-section d-flex align-items-center">
+    <canvas id="particles"></canvas>
+    <div class="container position-relative text-center text-lg-start">
+      <div class="row align-items-center">
+        <div class="col-lg-8 reveal">
+          <p class="hero-greeting mb-2"><span class="neon-dot"></span> Hola mundo, soy</p>
+          <h1 class="hero-title">Jany Esteban <span class="text-neon">Escobar Cabezas</span></h1>
+          <h2 class="hero-subtitle mb-3">
+            <span id="typed"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-desc">
+            Desarrollador de software con experiencia en <strong>Laravel</strong>, <strong>Flutter</strong> y
+            <strong>Docker</strong>, especializado en soluciones web y móviles con integración de APIs.
+          </p>
+          <div class="hero-actions mt-4">
+            <a href="https://canva.link/3hnn2l80nnnu7e2" id="downloadCV" class="btn btn-neon me-2 mb-2">
+              <i class="fa-solid fa-download me-2"></i>Descargar CV
+            </a>
+            <!-- <a href="#contact" class="btn btn-outline-neon mb-2">
+              <i class="fa-solid fa-paper-plane me-2"></i>Contactar
+            </a> -->
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator d-none d-lg-block" aria-label="Scroll">
+        <i class="fa-solid fa-angles-down"></i>
+      </a>
+    </div>
+  </header>
+
+  <!-- ============ SOBRE MÍ ============ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag">01 / Sobre mí</span>
+        <h2 class="section-title">Quién soy</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="row align-items-center g-5 mt-2">
+        <div class="col-lg-5 text-center reveal">
+          <div class="avatar-wrap">
+            <img src="assets/avatar.png" alt="Jany Esteban Escobar" class="img-fluid avatar-img">
+            <div class="avatar-glow"></div>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal">
+          <p class="lead-text">
+            Desarrollador <strong class="text-neon">full stack</strong> enfocado en desarrollo ágil,
+            optimización de procesos y soluciones escalables. Disfruto convertir problemas complejos en
+            productos limpios, mantenibles y con impacto real en el negocio.
+          </p>
+          <p class="text-muted-soft">
+            Tengo experiencia liderando equipos técnicos, desplegando aplicaciones con Docker en VPS,
+            integrando APIs externas (WhatsApp Business, Google, Mailchimp) y construyendo aplicaciones
+            móviles multiplataforma con Flutter.
+          </p>
+          <div class="row mt-4 info-grid">
+            <div class="col-sm-6">
+              <p>
+                <i class="fa-solid fa-location-dot text-neon me-2"></i>
+                <strong>Ubicación:</strong><br>
+                Cali, Colombia
+              </p>
+            </div>
+            <div class="col-sm-6">
+              <p>
+                <i class="fa-solid fa-phone text-neon me-2"></i>
+                <strong>Teléfono:</strong><br>
+                <a href="tel:+573152094191" class="link">+57 315 209 4191</a>
+              </p>
+            </div>
+            <div class="col-sm-6">
+              <p>
+                <i class="fa-solid fa-envelope text-neon me-2"></i>
+                <strong>Email:</strong><br>
+                <a href="mailto:janytj1207@gmail.com" class="link">janytj1207@gmail.com</a>
+              </p>
+            </div>
+            <div class="col-sm-6">
+              <p>
+                <i class="fa-solid fa-circle-check text-neon me-2"></i>
+                <strong>Disponibilidad:</strong><br>
+                Inmediata
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contadores -->
+      <div class="row text-center mt-5 g-4">
+        <div class="col-6 col-md-3 reveal">
+          <div class="counter-card">
+            <h3 class="counter" data-target="4">0</h3>
+            <p>Años de experiencia</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal">
+          <div class="counter-card">
+            <h3 class="counter" data-target="13">0</h3>
+            <p>Proyectos entregados</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal">
+          <div class="counter-card">
+            <h3 class="counter" data-target="28">0</h3>
+            <p>Tecnologías</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal">
+          <div class="counter-card">
+            <h3 class="counter" data-target="20" data-suffix="%">0</h3>
+            <p>Mejora en entregas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag">02 / Habilidades</span>
+        <h2 class="section-title">Stack técnico</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="row g-4 mt-2">
+        <!-- Lenguajes -->
+        <div class="col-lg-6 reveal">
+          <div class="skill-card">
+            <h4><i class="fa-solid fa-code text-neon me-2"></i>Lenguajes & Frameworks</h4>
+            <div class="skill-bar"><span>PHP / Laravel</span><div class="bar"><div class="fill" data-pct="90"></div></div></div>
+            <div class="skill-bar"><span>JavaScript / jQuery / React</span><div class="bar"><div class="fill" data-pct="85"></div></div></div>
+            <div class="skill-bar"><span>Dart / Flutter</span><div class="bar"><div class="fill" data-pct="80"></div></div></div>
+            <div class="skill-bar"><span>Java</span><div class="bar"><div class="fill" data-pct="70"></div></div></div>
+          </div>
+        </div>
+        <!-- Bases de datos -->
+        <div class="col-lg-6 reveal">
+          <div class="skill-card">
+            <h4><i class="fa-solid fa-database text-neon me-2"></i>Bases de datos</h4>
+            <div class="skill-bar"><span>MySQL</span><div class="bar"><div class="fill" data-pct="90"></div></div></div>
+            <div class="skill-bar"><span>PostgreSQL</span><div class="bar"><div class="fill" data-pct="80"></div></div></div>
+            <div class="skill-bar"><span>Oracle</span><div class="bar"><div class="fill" data-pct="65"></div></div></div>
+            <div class="skill-bar"><span>Redis</span><div class="bar"><div class="fill" data-pct="70"></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Badges -->
+      <div class="row g-4 mt-2">
+        <div class="col-md-4 reveal">
+          <div class="badge-card">
+            <h5><i class="fa-solid fa-server text-neon me-2"></i>DevOps</h5>
+            <div class="badges">
+              <span class="tech-badge"><i class="fa-brands fa-docker"></i> Docker</span>
+              <span class="tech-badge"><i class="fa-brands fa-git-alt"></i> Git</span>
+              <span class="tech-badge"><i class="fa-brands fa-github"></i> GitHub</span>
+              <span class="tech-badge"><i class="fa-brands fa-gitlab"></i> GitLab</span>
+              <span class="tech-badge"><i class="fa-solid fa-network-wired"></i> VPS</span>
+              <span class="tech-badge"><i class="fa-solid fa-bolt"></i> WebSockets</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="badge-card">
+            <h5><i class="fa-solid fa-plug text-neon me-2"></i>APIs</h5>
+            <div class="badges">
+              <span class="tech-badge"><i class="fa-brands fa-whatsapp"></i> WhatsApp Business</span>
+              <span class="tech-badge"><i class="fa-brands fa-google"></i> Google APIs</span>
+              <span class="tech-badge"><i class="fa-solid fa-envelope-open-text"></i> Mailchimp</span>
+              <span class="tech-badge"><i class="fa-solid fa-comment-sms"></i> SMS</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="badge-card">
+            <h5><i class="fa-solid fa-cloud text-neon me-2"></i>Nube</h5>
+            <div class="badges">
+              <span class="tech-badge"><i class="fa-solid fa-fire"></i> Firebase</span>
+              <span class="tech-badge"><i class="fa-brands fa-aws"></i> AWS (básico)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCIA ============ -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag">03 / Trayectoria</span>
+        <h2 class="section-title">Experiencia laboral</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="timeline mt-5">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2026 — Actualidad</span>
+            <h4>Ingeniero de Software</h4>
+            <h6 class="text-neon">Universidad Santiago de Cali</h6>
+            <p>Desarrollo de módulos en Laravel, soporte técnico y capacitación a usuarios internos.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025 — 2026</span>
+            <h4>Desarrollador Independiente</h4>
+            <h6 class="text-neon">Proyectos freelance</h6>
+            <p>Plataforma de reciclaje con reportes en tiempo real, dashboards interactivos y arquitectura en la nube.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2023 — 2025</span>
+            <h4>Desarrollador & Líder Técnico</h4>
+            <h6 class="text-neon">K2 Digital</h6>
+            <p>Desarrollo en Laravel y Flutter, integraciones API (WhatsApp, Google, Mailchimp, SMS, etc), despliegues con Docker en VPS. Logré una <strong>mejora del 20%</strong> en los tiempos de entrega del equipo.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2022 — 2023</span>
+            <h4>Auxiliar de Desarrollo</h4>
+            <h6 class="text-neon">Universidad Santiago de Cali</h6>
+            <p>Desarrollo de módulos en Laravel, soporte técnico y capacitación a usuarios internos.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2019 — 2021</span>
+            <h4>Tutor de Programación</h4>
+            <h6 class="text-neon">Independiente</h6>
+            <p>Mentoría en fundamentos de programación, lógica, bases de datos y desarrollo web.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROYECTOS ============ -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag">04 / Portafolio</span>
+        <h2 class="section-title">Proyectos destacados</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="row g-4 mt-2" id="projectsGrid">
+        <!-- Las cards se generan con jQuery -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal proyecto -->
+  <div class="modal fade" id="projectModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-dark">
+        <div class="modal-header border-0">
+          <h5 class="modal-title text-neon" id="projectModalTitle">Proyecto</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="projectModalBody"></div>
+        <div class="modal-footer border-0">
+          <a href="#" type="button" class="btn btn-outline-neon" target="_blank" rel="noopener noreferrer" id="projectModalLink">
+            <i class="fa-solid fa-arrow-up-right-from-square me-2"></i>
+            Ver proyecto
+          </a>
+          <button type="button" class="btn btn-outline-neon" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FORMACIÓN ============ -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag">05 / Educación</span>
+        <h2 class="section-title">Formación académica</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="row g-4 mt-3">
+        <div class="col-md-4 reveal">
+          <div class="edu-card">
+            <i class="fa-solid fa-school edu-icon"></i>
+            <h5>Bachiller Académico</h5>
+            <p class="text-neon mb-1">Colegio Mayor del Norte</p>
+            <small>2019</small>
+            <p class="mt-2">Educación media con énfasis académico.</p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="edu-card">
+            <i class="fa-solid fa-graduation-cap edu-icon"></i>
+            <h5>Tecnólogo ADSI</h5>
+            <p class="text-neon mb-1">SENA</p>
+            <small>2020 — 2022</small>
+            <p class="mt-2">Análisis y Desarrollo de Sistemas de Información.</p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="edu-card">
+            <i class="fa-solid fa-robot edu-icon"></i>
+            <h5>Inteligencia Artificial</h5>
+            <p class="text-neon mb-1">Curso · Nivel básico</p>
+            <small>2025</small>
+            <p class="mt-2">Fundamentos de IA, modelos y casos de uso.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="references" class="section section-alt">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag">06 / Recomendaciones</span>
+        <h2 class="section-title">Referencias</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="row g-4 mt-2">
+        <div class="col-md-6 reveal">
+          <div class="ref-card">
+            <h6 class="text-neon"><i class="fa-solid fa-briefcase me-2"></i>Laboral</h6>
+            <h5>Líder de Tecnología</h5>
+            <p class="mb-0">K2 Digital — Colombia</p>
+          </div>
+        </div>
+        <div class="col-md-6 reveal">
+          <div class="ref-card">
+            <h6 class="text-neon"><i class="fa-solid fa-briefcase me-2"></i>Laboral</h6>
+            <h5>Coordinador de Desarrollo</h5>
+            <p class="mb-0">Universidad Santiago de Cali</p>
+          </div>
+        </div>
+        <div class="col-md-6 reveal">
+          <div class="ref-card">
+            <h6 class="text-neon"><i class="fa-solid fa-user me-2"></i>Personal</h6>
+            <h5>Ingeniero de Software</h5>
+            <p class="mb-0">Cali, Colombia</p>
+          </div>
+        </div>
+        <div class="col-md-6 reveal">
+          <div class="ref-card">
+            <h6 class="text-neon"><i class="fa-solid fa-user me-2"></i>Personal</h6>
+            <h5>Docente Universitario</h5>
+            <p class="mb-0">Universidad Santiago de Cali</p>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text-muted-soft mt-4 small">
+        <i class="fa-solid fa-lock me-1"></i> Datos de contacto disponibles bajo solicitud.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag">07 / Hablemos</span>
+        <h2 class="section-title">Contacto</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="row g-5 mt-2">
+        <div class="col-lg-5 reveal">
+          <h4>¿Tienes una idea?</h4>
+          <p class="text-muted-soft">
+            Cuéntame tu proyecto y te respondo en menos de 24 horas. Disponible para
+            colaboraciones, consultorías y proyectos full stack.
+          </p>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-envelope text-neon me-2"></i>janytj1207@gmail.com</li>
+            <li><i class="fa-solid fa-phone text-neon me-2"></i>+57 315 209 4191</li>
+            <li><i class="fa-solid fa-location-dot text-neon me-2"></i>Colombia</li>
+          </ul>
+        </div>
+        <div class="col-lg-7 reveal">
+          <form id="contactForm" novalidate>
+            <div class="mb-3">
+              <label class="form-label">Nombre</label>
+              <input type="text" class="form-control form-dark" id="name" required minlength="2">
+              <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control form-dark" id="email" required>
+              <div class="invalid-feedback">Ingresa un email válido.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Mensaje</label>
+              <textarea class="form-control form-dark" id="message" rows="5" required minlength="10"></textarea>
+              <div class="invalid-feedback">El mensaje debe tener al menos 10 caracteres.</div>
+            </div>
+            <button type="submit" class="btn btn-neon w-100">
+              <i class="fa-solid fa-paper-plane me-2"></i>Enviar mensaje
+            </button>
+            <div id="formAlert" class="alert alert-success mt-3 d-none">
+              <i class="fa-solid fa-check-circle me-2"></i>¡Mensaje enviado! Te responderé pronto.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer text-center">
+    <div class="container">
+      <h5 class="mb-3"><span class="brand-bracket">&lt;</span>JEE<span class="brand-bracket">/&gt;</span></h5>
+      <div class="social-links mb-3">
+        <a href="https://github.com/JanyYenis" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/jany-esteban-escobar-47463b260/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <!-- <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a> -->
+        <a href="https://wa.me/573152094191" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+      <p class="mb-0 small text-muted-soft">
+        © <span id="year"></span> 
+        Jany Esteban Escobar Cabezas · Diseñado y desarrollado con 
+        <i class="fa-solid fa-heart text-neon"></i>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botón volver arriba -->
+  <button id="toTop" class="to-top" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
